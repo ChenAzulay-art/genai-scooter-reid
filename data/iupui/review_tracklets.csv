@@ -1,0 +1,431 @@
+tracklet,scene,proposed_id,camera,first_frame,n_crops,proposed_short,final_id,uniform,note
+0,09-26_scene1,09-26_scene1_id0,2,721,6,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+1,09-26_scene1,09-26_scene1_id0,2,739,49,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+4,09-26_scene1,09-26_scene1_id0,6,830,77,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+5,09-26_scene1,09-26_scene1_id0,6,924,7,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+3,09-26_scene1,09-26_scene1_id1,5,813,17,id1,id0,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+2,09-26_scene1,09-26_scene1_id2,3,784,23,id2,id0,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+6,09-26_scene10,09-26_scene10_id0,1,7099,16,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+7,09-26_scene10,09-26_scene10_id0,4,7080,22,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+8,09-26_scene11,09-26_scene11_id0,2,7390,32,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+9,09-26_scene11,09-26_scene11_id0,3,7417,10,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+10,09-26_scene11,09-26_scene11_id0,5,7445,23,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+11,09-26_scene11,09-26_scene11_id0,6,7447,8,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+17,09-26_scene12,09-26_scene12_id0,6,7838,10,id0,id2,0,
+19,09-26_scene12,09-26_scene12_id0,6,7864,3,id0,id0,0,
+21,09-26_scene12,09-26_scene12_id0,6,7867,4,id0,id0,0,
+23,09-26_scene12,09-26_scene12_id0,6,7876,7,id0,id7,0,
+25,09-26_scene12,09-26_scene12_id0,6,7887,6,id0,id7,0,
+31,09-26_scene12,09-26_scene12_id0,6,7930,5,id0,id7,0,
+12,09-26_scene12,09-26_scene12_id1,5,7823,25,id1,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+16,09-26_scene12,09-26_scene12_id1,6,7828,37,id1,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+34,09-26_scene12,09-26_scene12_id1,6,7950,7,id1,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+18,09-26_scene12,09-26_scene12_id2,6,7856,4,id2,,0,
+20,09-26_scene12,09-26_scene12_id2,6,7866,14,id2,,0,
+29,09-26_scene12,09-26_scene12_id2,6,7920,7,id2,,0,
+24,09-26_scene12,09-26_scene12_id3,6,7880,28,id3,drop,0,
+32,09-26_scene12,09-26_scene12_id3,6,7931,3,id3,drop,0,
+27,09-26_scene12,09-26_scene12_id4,6,7892,16,id4,drop,0,
+30,09-26_scene12,09-26_scene12_id4,6,7928,5,id4,drop,0,
+28,09-26_scene12,09-26_scene12_id5,6,7900,9,id5,drop,0,
+14,09-26_scene12,09-26_scene12_id6,5,7871,93,id6,id1,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+35,09-26_scene13,09-26_scene13_id0,3,8570,88,id0,drop,0,
+40,09-26_scene13,09-26_scene13_id0,3,8671,26,id0,id7,0,
+49,09-26_scene13,09-26_scene13_id0,5,8710,12,id0,drop,0,
+42,09-26_scene13,09-26_scene13_id1,3,8678,3,id1,drop,0,
+48,09-26_scene13,09-26_scene13_id1,5,8701,5,id1,drop,0,
+45,09-26_scene13,09-26_scene13_id2,3,8724,4,id2,,0,
+55,09-26_scene13,09-26_scene13_id2,5,8744,11,id2,,0,
+36,09-26_scene13,09-26_scene13_id3,3,8580,4,id3,id3,0,
+37,09-26_scene13,09-26_scene13_id3,3,8593,5,id3,id3,0,
+38,09-26_scene13,09-26_scene13_id3,3,8604,29,id3,id3,0,
+39,09-26_scene13,09-26_scene13_id3,3,8649,19,id3,id3,0,
+50,09-26_scene13,09-26_scene13_id3,5,8713,9,id3,drop,0,
+43,09-26_scene13,09-26_scene13_id4,3,8679,3,id4,id3,0,
+47,09-26_scene13,09-26_scene13_id4,5,8700,3,id4,id3,0,
+41,09-26_scene13,09-26_scene13_id5,3,8671,32,id5,id7,0,
+52,09-26_scene13,09-26_scene13_id5,5,8727,25,id5,,0,
+61,09-26_scene13,09-26_scene13_id5,6,8751,6,id5,,0,
+57,09-26_scene13,09-26_scene13_id6,5,8747,6,id6,,0,
+51,09-26_scene13,09-26_scene13_id7,5,8725,28,id7,,0,
+60,09-26_scene13,09-26_scene13_id7,6,8751,11,id7,,0,
+66,09-26_scene14,09-26_scene14_id0,5,10212,15,id0,id0,0,
+68,09-26_scene14,09-26_scene14_id0,6,10190,38,id0,id0,0,
+67,09-26_scene14,09-26_scene14_id1,5,10214,17,id1,id1,0,
+69,09-26_scene14,09-26_scene14_id1,6,10192,33,id1,id1,0,
+62,09-26_scene14,09-26_scene14_id2,2,10158,23,id2,id1,0,
+64,09-26_scene14,09-26_scene14_id2,3,10167,11,id2,id1,0,
+63,09-26_scene14,09-26_scene14_id3,2,10167,17,id3,id0,0,
+65,09-26_scene14,09-26_scene14_id3,3,10167,16,id3,id0,0,
+71,09-26_scene15,09-26_scene15_id0,1,10434,4,id0,drop,0,
+72,09-26_scene15,09-26_scene15_id0,4,10448,5,id0,drop,0,
+70,09-26_scene15,09-26_scene15_id1,1,10434,4,id1,,0,
+74,09-26_scene15,09-26_scene15_id1,6,10474,3,id1,,0,
+73,09-26_scene15,09-26_scene15_id2,6,10469,8,id2,,0,
+75,09-26_scene16,09-26_scene16_id0,3,13848,20,id0,drop,0,
+78,09-26_scene16,09-26_scene16_id0,3,13877,77,id0,drop,0,
+79,09-26_scene16,09-26_scene16_id0,3,13968,37,id0,G_0926_woman_blacktop,0,
+81,09-26_scene16,09-26_scene16_id0,3,14013,84,id0,G_0926_woman_blacktop,0,
+84,09-26_scene16,09-26_scene16_id0,5,13815,39,id0,drop,0,
+88,09-26_scene16,09-26_scene16_id0,5,14114,30,id0,G_0926_woman_blacktop,0,
+90,09-26_scene16,09-26_scene16_id0,6,14130,4,id0,G_0926_woman_blacktop,0,
+92,09-26_scene16,09-26_scene16_id0,6,14148,5,id0,G_0926_man_greyshirt,0,
+97,09-26_scene16,09-26_scene16_id0,6,14178,5,id0,G_0926_man_greyshirt,0,
+99,09-26_scene16,09-26_scene16_id0,6,14237,34,id0,G_0926_man_greyshirt,0,
+101,09-26_scene16,09-26_scene16_id0,6,14279,3,id0,G_0926_man_greyshirt,0,
+102,09-26_scene16,09-26_scene16_id0,6,14290,5,id0,drop,0,
+76,09-26_scene16,09-26_scene16_id1,3,13848,15,id1,drop,0,
+77,09-26_scene16,09-26_scene16_id1,3,13876,51,id1,drop,0,
+80,09-26_scene16,09-26_scene16_id1,3,13975,19,id1,G_0926_man_greyshirt,0,
+82,09-26_scene16,09-26_scene16_id1,3,14045,10,id1,G_0926_man_greyshirt,0,
+83,09-26_scene16,09-26_scene16_id1,3,14066,44,id1,G_0926_man_greyshirt,0,
+85,09-26_scene16,09-26_scene16_id1,5,13816,21,id1,drop,0,
+89,09-26_scene16,09-26_scene16_id1,5,14118,27,id1,G_0926_man_greyshirt,0,
+93,09-26_scene16,09-26_scene16_id2,6,14149,11,id2,G_0926_woman_blacktop,0,
+95,09-26_scene16,09-26_scene16_id2,6,14169,3,id2,G_0926_woman_blacktop,0,
+98,09-26_scene16,09-26_scene16_id2,6,14179,3,id2,G_0926_woman_blacktop,0,
+100,09-26_scene16,09-26_scene16_id2,6,14247,33,id2,G_0926_woman_blacktop,0,
+103,09-26_scene17,09-26_scene17_id0,2,14539,7,id0,G_0926_man_greyshirt,0,
+105,09-26_scene17,09-26_scene17_id0,2,14553,7,id0,G_0926_woman_blacktop,0,
+108,09-26_scene17,09-26_scene17_id0,3,14491,37,id0,G_0926_woman_blacktop,0,
+111,09-26_scene17,09-26_scene17_id0,4,14526,29,id0,G_0926_woman_blacktop,0,
+107,09-26_scene17,09-26_scene17_id1,3,14479,35,id1,G_0926_man_greyshirt,0,
+109,09-26_scene17,09-26_scene17_id1,4,14512,37,id1,G_0926_man_greyshirt,0,
+117,09-26_scene17,09-26_scene17_id1,5,14417,59,id1,G_0926_man_greyshirt,0,
+112,09-26_scene17,09-26_scene17_id2,5,14360,7,id2,drop,0,
+113,09-26_scene17,09-26_scene17_id2,5,14379,7,id2,G_0926_woman_blacktop,0,
+116,09-26_scene17,09-26_scene17_id2,5,14406,9,id2,G_0926_man_greyshirt,0,
+118,09-26_scene17,09-26_scene17_id2,5,14428,56,id2,G_0926_woman_blacktop,0,
+126,09-26_scene18,09-26_scene18_id0,5,15301,5,id0,drop,0,
+127,09-26_scene18,09-26_scene18_id0,5,15310,6,id0,id0,0,
+128,09-26_scene18,09-26_scene18_id1,6,15286,4,id1,id0,0,
+129,09-26_scene18,09-26_scene18_id1,6,15296,6,id1,id3,0,
+123,09-26_scene18,09-26_scene18_id2,3,15260,8,id2,drop,0,
+124,09-26_scene18,09-26_scene18_id2,5,15278,12,id2,id3,0,
+119,09-26_scene18,09-26_scene18_id3,2,15237,40,id3,id3,0,
+121,09-26_scene18,09-26_scene18_id3,3,15237,34,id3,id3,0,
+125,09-26_scene18,09-26_scene18_id3,5,15280,35,id3,id0,0,
+132,09-26_scene19,09-26_scene19_id0,5,15379,9,id0,,0,
+140,09-26_scene2,09-26_scene2_id0,2,2302,11,id0,,0,
+141,09-26_scene2,09-26_scene2_id0,4,2308,11,id0,,0,
+143,09-26_scene2,09-26_scene2_id0,4,2338,13,id0,id1,0,
+150,09-26_scene2,09-26_scene2_id0,4,2442,3,id0,,0,
+152,09-26_scene2,09-26_scene2_id0,4,2456,5,id0,id1,0,
+155,09-26_scene2,09-26_scene2_id0,4,2487,6,id0,,0,
+159,09-26_scene2,09-26_scene2_id0,4,2508,4,id0,,0,
+162,09-26_scene2,09-26_scene2_id0,4,2549,5,id0,,0,
+168,09-26_scene2,09-26_scene2_id0,4,2712,12,id0,,0,
+134,09-26_scene2,09-26_scene2_id1,1,2761,25,id1,,0,
+144,09-26_scene2,09-26_scene2_id1,4,2358,7,id1,,0,
+147,09-26_scene2,09-26_scene2_id1,4,2396,6,id1,,0,
+148,09-26_scene2,09-26_scene2_id1,4,2408,4,id1,,0,
+149,09-26_scene2,09-26_scene2_id1,4,2422,4,id1,,0,
+151,09-26_scene2,09-26_scene2_id1,4,2442,7,id1,,0,
+156,09-26_scene2,09-26_scene2_id1,4,2488,6,id1,,0,
+163,09-26_scene2,09-26_scene2_id1,4,2551,4,id1,,0,
+165,09-26_scene2,09-26_scene2_id1,4,2572,4,id1,id0,0,
+166,09-26_scene2,09-26_scene2_id1,4,2586,163,id1,,0,
+133,09-26_scene2,09-26_scene2_id2,1,2760,31,id2,drop,0,
+139,09-26_scene2,09-26_scene2_id2,2,2295,11,id2,id1,0,
+169,09-26_scene2,09-26_scene2_id2,4,2738,12,id2,id1,0,
+170,09-26_scene2,09-26_scene2_id3,4,2759,4,id3,drop,0,
+135,09-26_scene2,09-26_scene2_id4,1,2763,12,id4,id1,0,
+138,09-26_scene2,09-26_scene2_id5,2,2283,15,id5,id0,0,
+171,09-26_scene20,09-26_scene20_id0,2,16971,10,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+172,09-26_scene20,09-26_scene20_id0,3,16955,27,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+173,09-26_scene20,09-26_scene20_id0,4,16879,57,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+174,09-26_scene3,09-26_scene3_id0,3,2851,4,id0,,0,low confidence (night / crowded): please spot-check
+175,09-26_scene3,09-26_scene3_id0,3,2867,3,id0,,0,low confidence (night / crowded): please spot-check
+179,09-26_scene3,09-26_scene3_id1,6,2846,5,id1,,0,low confidence (night / crowded): please spot-check
+176,09-26_scene3,09-26_scene3_id2,3,2870,11,id2,,0,low confidence (night / crowded): please spot-check
+178,09-26_scene3,09-26_scene3_id2,5,2895,20,id2,,0,low confidence (night / crowded): please spot-check
+180,09-26_scene4,09-26_scene4_id0,1,4450,8,id0,drop,0,
+184,09-26_scene4,09-26_scene4_id0,4,4421,31,id0,drop,0,
+183,09-26_scene4,09-26_scene4_id1,4,4418,36,id1,,0,
+181,09-26_scene4,09-26_scene4_id2,1,4451,21,id2,id1,0,
+185,09-26_scene4,09-26_scene4_id2,4,4432,20,id2,drop,0,
+182,09-26_scene4,09-26_scene4_id3,4,4416,27,id3,drop,0,
+187,09-26_scene5,09-26_scene5_id0,3,5147,20,id0,,0,
+186,09-26_scene5,09-26_scene5_id1,2,5138,4,id1,id0,0,
+195,09-26_scene6,09-26_scene6_id0,5,5711,19,id0,,0,
+198,09-26_scene6,09-26_scene6_id0,6,5723,11,id0,id9,0,
+200,09-26_scene6,09-26_scene6_id0,6,5757,4,id0,,0,
+199,09-26_scene6,09-26_scene6_id1,6,5732,3,id1,id0,0,
+189,09-26_scene6,09-26_scene6_id2,1,5630,13,id2,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+194,09-26_scene6,09-26_scene6_id2,4,5616,16,id2,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+191,09-26_scene6,09-26_scene6_id3,2,5677,6,id3,,0,
+204,09-26_scene7,09-26_scene7_id0,4,5894,4,id0,,0,
+205,09-26_scene7,09-26_scene7_id0,4,5903,65,id0,,0,
+201,09-26_scene7,09-26_scene7_id1,1,5984,36,id1,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+203,09-26_scene7,09-26_scene7_id1,4,5884,52,id1,id0,0,
+208,09-26_scene7,09-26_scene7_id1,4,5961,26,id1,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+224,09-26_scene8,09-26_scene8_id0,3,6475,14,id0,drop,0,
+226,09-26_scene8,09-26_scene8_id0,3,6502,6,id0,,0,
+243,09-26_scene8,09-26_scene8_id0,5,6501,29,id0,,0,
+247,09-26_scene8,09-26_scene8_id0,6,6291,13,id0,id23,0,
+254,09-26_scene8,09-26_scene8_id0,6,6529,14,id0,,0,
+259,09-26_scene8,09-26_scene8_id0,6,6628,8,id0,id2,0,
+260,09-26_scene8,09-26_scene8_id0,6,6638,22,id0,id2,0,
+213,09-26_scene8,09-26_scene8_id1,1,6540,36,id1,,0,
+234,09-26_scene8,09-26_scene8_id1,4,6340,5,id1,id4,0,
+257,09-26_scene8,09-26_scene8_id1,6,6581,42,id1,,0,
+241,09-26_scene8,09-26_scene8_id10,5,6327,7,id10,id21,0,
+246,09-26_scene8,09-26_scene8_id10,5,6554,10,id10,,0,
+256,09-26_scene8,09-26_scene8_id10,6,6563,12,id10,,0,
+248,09-26_scene8,09-26_scene8_id11,6,6342,5,id11,id22,0,
+221,09-26_scene8,09-26_scene8_id12,3,6308,3,id12,,0,
+209,09-26_scene8,09-26_scene8_id2,1,6362,17,id2,id13,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+210,09-26_scene8,09-26_scene8_id2,1,6512,17,id2,,0,
+214,09-26_scene8,09-26_scene8_id2,1,6549,42,id2,,0,
+215,09-26_scene8,09-26_scene8_id2,2,6455,17,id2,drop,0,
+235,09-26_scene8,09-26_scene8_id2,4,6343,16,id2,id13,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+239,09-26_scene8,09-26_scene8_id2,4,6369,134,id2,id4,0,
+258,09-26_scene8,09-26_scene8_id2,6,6594,61,id2,,0,
+253,09-26_scene8,09-26_scene8_id3,6,6514,11,id3,,0,
+232,09-26_scene8,09-26_scene8_id4,4,6320,4,id4,,0,
+233,09-26_scene8,09-26_scene8_id4,4,6335,10,id4,,0,
+238,09-26_scene8,09-26_scene8_id4,4,6364,146,id4,,0,
+251,09-26_scene8,09-26_scene8_id4,6,6357,16,id4,id22,0,
+225,09-26_scene8,09-26_scene8_id5,3,6487,9,id5,,0,
+227,09-26_scene8,09-26_scene8_id5,3,6530,12,id5,,0,
+245,09-26_scene8,09-26_scene8_id5,5,6548,8,id5,,0,
+262,09-26_scene8,09-26_scene8_id6,6,6660,4,id6,id1,0,
+228,09-26_scene8,09-26_scene8_id7,3,6534,6,id7,drop,0,
+212,09-26_scene8,09-26_scene8_id8,1,6534,10,id8,drop,0,
+217,09-26_scene8,09-26_scene8_id9,2,6483,3,id9,id0,0,
+263,09-26_scene9,09-26_scene9_id0,1,6733,26,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+264,09-26_scene9,09-26_scene9_id0,4,6710,25,id0,,1,"study uniform (orange shirt, helmet): treated as junk for other uniform riders"
+267,10-05_scene21,10-05_scene21_id0,1,2368,10,id0,drop,0,low confidence (night / crowded): please spot-check
+273,10-05_scene21,10-05_scene21_id0,2,2241,18,id0,,0,low confidence (night / crowded): please spot-check
+274,10-05_scene21,10-05_scene21_id0,4,2294,4,id0,,0,low confidence (night / crowded): please spot-check
+275,10-05_scene21,10-05_scene21_id0,4,2310,3,id0,,0,low confidence (night / crowded): please spot-check
+279,10-05_scene21,10-05_scene21_id0,6,2271,29,id0,,0,low confidence (night / crowded): please spot-check
+280,10-05_scene22,10-05_scene22_id0,1,3235,16,id0,,0,low confidence (night / crowded): please spot-check
+282,10-05_scene22,10-05_scene22_id0,4,3215,3,id0,,0,low confidence (night / crowded): please spot-check
+284,10-05_scene23,10-05_scene23_id0,1,3918,15,id0,id1,0,low confidence (night / crowded): please spot-check
+285,10-05_scene23,10-05_scene23_id0,2,3703,15,id0,,0,low confidence (night / crowded): please spot-check
+287,10-05_scene23,10-05_scene23_id0,4,3687,5,id0,,0,low confidence (night / crowded): please spot-check
+289,10-05_scene23,10-05_scene23_id0,4,3716,3,id0,,0,low confidence (night / crowded): please spot-check
+293,10-05_scene23,10-05_scene23_id0,4,3758,3,id0,,0,low confidence (night / crowded): please spot-check
+297,10-05_scene23,10-05_scene23_id0,4,3790,6,id0,,0,low confidence (night / crowded): please spot-check
+299,10-05_scene23,10-05_scene23_id0,4,3807,3,id0,,0,low confidence (night / crowded): please spot-check
+283,10-05_scene23,10-05_scene23_id1,1,3845,6,id1,,0,low confidence (night / crowded): please spot-check
+288,10-05_scene23,10-05_scene23_id1,4,3716,5,id1,,0,low confidence (night / crowded): please spot-check
+296,10-05_scene23,10-05_scene23_id1,4,3768,7,id1,,0,low confidence (night / crowded): please spot-check
+298,10-05_scene23,10-05_scene23_id1,4,3790,4,id1,,0,low confidence (night / crowded): please spot-check
+300,10-05_scene23,10-05_scene23_id1,4,3809,20,id1,,0,low confidence (night / crowded): please spot-check
+301,10-05_scene23,10-05_scene23_id1,4,3853,6,id1,,0,low confidence (night / crowded): please spot-check
+302,10-05_scene23,10-05_scene23_id1,4,3867,3,id1,,0,low confidence (night / crowded): please spot-check
+303,10-05_scene23,10-05_scene23_id1,4,3876,4,id1,,0,low confidence (night / crowded): please spot-check
+306,10-05_scene23,10-05_scene23_id1,4,3904,3,id1,,0,low confidence (night / crowded): please spot-check
+307,10-05_scene23,10-05_scene23_id1,4,3918,3,id1,,0,low confidence (night / crowded): please spot-check
+312,10-05_scene24,10-05_scene24_id0,2,4456,4,id0,,0,low confidence (night / crowded): please spot-check
+314,10-05_scene24,10-05_scene24_id0,2,4599,4,id0,,0,low confidence (night / crowded): please spot-check
+316,10-05_scene24,10-05_scene24_id0,3,4480,4,id0,,0,low confidence (night / crowded): please spot-check
+318,10-05_scene24,10-05_scene24_id0,3,4538,3,id0,,0,low confidence (night / crowded): please spot-check
+320,10-05_scene24,10-05_scene24_id0,3,4571,9,id0,,0,low confidence (night / crowded): please spot-check
+321,10-05_scene24,10-05_scene24_id0,3,4600,6,id0,,0,low confidence (night / crowded): please spot-check
+322,10-05_scene24,10-05_scene24_id0,3,4611,3,id0,,0,low confidence (night / crowded): please spot-check
+324,10-05_scene24,10-05_scene24_id0,4,4660,9,id0,,0,low confidence (night / crowded): please spot-check
+325,10-05_scene24,10-05_scene24_id0,5,4588,15,id0,,0,low confidence (night / crowded): please spot-check
+328,10-05_scene24,10-05_scene24_id0,5,4684,20,id0,,0,low confidence (night / crowded): please spot-check
+309,10-05_scene24,10-05_scene24_id1,2,4381,17,id1,,0,low confidence (night / crowded): please spot-check
+310,10-05_scene24,10-05_scene24_id1,2,4422,29,id1,,0,low confidence (night / crowded): please spot-check
+313,10-05_scene24,10-05_scene24_id1,2,4519,73,id1,,0,low confidence (night / crowded): please spot-check
+317,10-05_scene24,10-05_scene24_id1,3,4510,17,id1,,0,low confidence (night / crowded): please spot-check
+319,10-05_scene24,10-05_scene24_id1,3,4550,8,id1,,0,low confidence (night / crowded): please spot-check
+323,10-05_scene24,10-05_scene24_id1,3,4627,45,id1,,0,low confidence (night / crowded): please spot-check
+326,10-05_scene24,10-05_scene24_id1,5,4622,44,id1,,0,low confidence (night / crowded): please spot-check
+327,10-05_scene24,10-05_scene24_id1,5,4683,7,id1,,0,low confidence (night / crowded): please spot-check
+329,10-05_scene24,10-05_scene24_id1,5,4701,9,id1,,0,low confidence (night / crowded): please spot-check
+331,10-05_scene24,10-05_scene24_id1,5,4729,4,id1,,0,low confidence (night / crowded): please spot-check
+333,10-05_scene25,10-05_scene25_id0,2,4877,28,id0,,0,low confidence (night / crowded): please spot-check
+332,10-05_scene25,10-05_scene25_id1,2,4874,15,id1,,0,low confidence (night / crowded): please spot-check
+335,10-05_scene26,10-05_scene26_id0,3,5149,3,id0,,0,low confidence (night / crowded): please spot-check
+337,10-05_scene26,10-05_scene26_id0,5,5159,5,id0,,0,low confidence (night / crowded): please spot-check
+336,10-05_scene26,10-05_scene26_id1,5,5155,7,id1,,0,low confidence (night / crowded): please spot-check
+339,10-05_scene27,10-05_scene27_id0,1,11541,16,id0,,0,low confidence (night / crowded): please spot-check
+340,10-05_scene27,10-05_scene27_id0,6,11592,7,id0,,0,low confidence (night / crowded): please spot-check
+341,10-05_scene27,10-05_scene27_id0,6,11608,3,id0,,0,low confidence (night / crowded): please spot-check
+344,10-05_scene28,10-05_scene28_id0,2,27792,58,id0,,0,low confidence (night / crowded): please spot-check
+348,10-05_scene28,10-05_scene28_id0,3,27849,10,id0,,0,low confidence (night / crowded): please spot-check
+346,10-05_scene28,10-05_scene28_id1,2,27843,3,id1,drop,0,low confidence (night / crowded): please spot-check
+351,10-09-1_scene29,10-09-1_scene29_id0,2,15,19,id0,drop,0,
+353,10-09-1_scene29,10-09-1_scene29_id0,2,46,28,id0,,0,
+355,10-09-1_scene29,10-09-1_scene29_id0,3,0,11,id0,,0,
+356,10-09-1_scene29,10-09-1_scene29_id0,3,19,29,id0,,0,
+357,10-09-1_scene29,10-09-1_scene29_id0,4,71,8,id0,,0,
+358,10-09-1_scene29,10-09-1_scene29_id0,4,90,7,id0,,0,
+352,10-09-1_scene29,10-09-1_scene29_id1,2,19,23,id1,drop,0,
+349,10-09-1_scene29,10-09-1_scene29_id2,2,0,3,id2,,0,
+359,10-09-1_scene30,10-09-1_scene30_id0,2,6210,5,id0,,0,
+360,10-09-1_scene31,10-09-1_scene31_id0,1,7030,24,id0,,0,
+361,10-09-1_scene31,10-09-1_scene31_id0,2,7092,110,id0,,0,
+362,10-09-1_scene31,10-09-1_scene31_id0,4,7038,177,id0,,0,
+364,10-09-1_scene32,10-09-1_scene32_id0,2,10405,45,id0,,0,
+365,10-09-1_scene32,10-09-1_scene32_id0,2,10456,30,id0,id5,0,
+367,10-09-1_scene32,10-09-1_scene32_id0,2,10492,8,id0,id5,0,
+374,10-09-1_scene32,10-09-1_scene32_id0,3,10666,20,id0,,0,
+378,10-09-1_scene32,10-09-1_scene32_id0,5,10566,17,id0,,0,
+377,10-09-1_scene32,10-09-1_scene32_id1,5,10557,30,id1,,0,
+382,10-09-1_scene32,10-09-1_scene32_id1,6,10483,12,id1,drop,0,
+371,10-09-1_scene32,10-09-1_scene32_id2,3,10468,3,id2,id5,0,
+372,10-09-1_scene32,10-09-1_scene32_id2,3,10479,4,id2,id5,0,
+375,10-09-1_scene32,10-09-1_scene32_id2,3,10683,7,id2,id1,0,
+383,10-09-1_scene32,10-09-1_scene32_id2,6,10496,12,id2,id0,0,
+370,10-09-1_scene32,10-09-1_scene32_id3,3,10465,5,id3,id0,0,
+363,10-09-1_scene32,10-09-1_scene32_id4,2,10405,83,id4,id5,0,
+380,10-09-1_scene32,10-09-1_scene32_id4,5,10585,12,id4,id0,0,
+384,10-09-2_scene33,10-09-2_scene33_id0,2,3882,14,id0,,0,
+387,10-09-2_scene33,10-09-2_scene33_id0,2,3949,17,id0,id5,0,
+390,10-09-2_scene33,10-09-2_scene33_id0,2,3976,17,id0,id6,0,
+392,10-09-2_scene33,10-09-2_scene33_id1,2,3991,5,id1,,0,
+389,10-09-2_scene33,10-09-2_scene33_id2,2,3975,14,id2,drop,0,
+388,10-09-2_scene33,10-09-2_scene33_id3,2,3954,27,id3,id1,0,
+399,10-10_scene34,10-10_scene34_id0,5,2949,22,id0,,0,
+402,10-10_scene34,10-10_scene34_id0,6,2977,28,id0,,0,
+403,10-10_scene34,10-10_scene34_id0,6,3016,3,id0,,0,
+393,10-10_scene34,10-10_scene34_id1,1,2950,11,id1,,0,
+394,10-10_scene34,10-10_scene34_id1,1,2964,4,id1,,0,
+397,10-10_scene34,10-10_scene34_id2,2,2953,15,id2,,0,
+398,10-10_scene34,10-10_scene34_id2,3,2989,14,id2,,0,
+400,10-10_scene34,10-10_scene34_id2,5,3005,18,id2,,0,
+407,10-10_scene35,10-10_scene35_id0,3,3107,7,id0,,0,
+412,10-10_scene35,10-10_scene35_id0,5,3157,5,id0,id3,0,
+410,10-10_scene35,10-10_scene35_id1,5,3118,10,id1,,0,
+405,10-10_scene35,10-10_scene35_id2,1,3130,121,id2,,0,
+409,10-10_scene35,10-10_scene35_id2,4,3279,75,id2,,0,
+415,10-10_scene35,10-10_scene35_id2,6,3113,18,id2,,0,
+406,10-10_scene35,10-10_scene35_id3,3,3099,13,id3,,0,
+416,10-10_scene36,10-10_scene36_id0,1,4737,26,id0,,0,
+417,10-10_scene36,10-10_scene36_id0,1,4789,12,id0,,0,
+418,10-10_scene36,10-10_scene36_id0,1,4820,10,id0,,0,
+421,10-10_scene36,10-10_scene36_id0,4,4716,18,id0,,0,
+422,10-10_scene36,10-10_scene36_id0,4,4826,7,id0,,0,
+423,10-10_scene36,10-10_scene36_id0,4,4842,15,id0,,0,
+426,10-10_scene37,10-10_scene37_id0,1,5502,21,id0,,0,
+427,10-10_scene37,10-10_scene37_id0,4,5449,4,id0,,0,
+428,10-10_scene37,10-10_scene37_id0,4,5465,13,id0,,0,
+429,10-10_scene37,10-10_scene37_id0,4,5495,15,id0,,0,
+430,10-10_scene37,10-10_scene37_id1,6,5571,3,id1,id0,0,
+433,10-10_scene38,10-10_scene38_id0,1,5869,20,id0,,0,
+435,10-10_scene38,10-10_scene38_id0,2,5846,4,id0,id1,0,
+436,10-10_scene38,10-10_scene38_id0,4,5857,18,id0,id0,0,
+438,10-10_scene38,10-10_scene38_id0,6,5900,23,id0,drop,0,
+432,10-10_scene38,10-10_scene38_id1,1,5868,21,id1,,0,
+437,10-10_scene38,10-10_scene38_id1,4,5867,11,id1,drop,0,
+439,10-10_scene38,10-10_scene38_id1,6,5902,8,id1,drop,0,
+434,10-10_scene38,10-10_scene38_id2,2,5820,18,id2,id1,0,
+447,10-10_scene39,10-10_scene39_id0,4,6317,9,id0,,0,
+448,10-10_scene39,10-10_scene39_id0,4,6330,7,id0,,0,
+444,10-10_scene39,10-10_scene39_id1,2,6254,34,id1,,0,
+446,10-10_scene39,10-10_scene39_id1,4,6315,13,id1,,0,
+443,10-10_scene39,10-10_scene39_id2,2,6252,14,id2,id0,0,
+445,10-10_scene39,10-10_scene39_id2,2,6281,9,id2,drop,0,
+440,10-10_scene39,10-10_scene39_id3,1,6329,3,id3,id1,0,
+455,10-10_scene40,10-10_scene40_id0,3,10416,11,id0,,0,
+457,10-10_scene40,10-10_scene40_id0,5,10433,13,id0,drop,0,
+453,10-10_scene40,10-10_scene40_id1,3,10404,34,id1,drop,0,
+456,10-10_scene40,10-10_scene40_id1,5,10431,22,id1,id0,0,
+451,10-10_scene40,10-10_scene40_id2,3,10400,27,id2,drop,0,
+459,10-10_scene40,10-10_scene40_id2,5,10444,5,id2,drop,0,
+454,10-10_scene40,10-10_scene40_id3,3,10404,35,id3,,0,
+458,10-10_scene40,10-10_scene40_id3,5,10437,16,id3,,0,
+452,10-10_scene40,10-10_scene40_id4,3,10402,5,id4,id3,0,
+463,10-10_scene41,10-10_scene41_id0,2,12094,6,id0,,0,
+466,10-10_scene41,10-10_scene41_id0,3,12127,5,id0,,0,
+471,10-10_scene41,10-10_scene41_id0,5,12154,11,id0,,0,
+465,10-10_scene41,10-10_scene41_id1,3,12126,4,id1,id0,0,
+467,10-10_scene41,10-10_scene41_id1,3,12139,12,id1,id0,0,
+470,10-10_scene41,10-10_scene41_id1,5,12153,17,id1,id0,0,
+464,10-10_scene41,10-10_scene41_id2,3,12126,8,id2,drop,0,
+468,10-10_scene41,10-10_scene41_id2,3,12144,8,id2,,0,
+472,10-10_scene41,10-10_scene41_id2,5,12154,19,id2,,0,
+473,10-10_scene41,10-10_scene41_id3,6,12187,4,id3,,0,
+460,10-10_scene41,10-10_scene41_id4,2,11801,8,id4,id2,0,
+474,10-10_scene42,10-10_scene42_id0,3,13653,9,id0,,0,
+475,10-10_scene42,10-10_scene42_id0,5,13659,13,id0,,0,
+476,10-10_scene42,10-10_scene42_id0,6,13682,12,id0,,0,
+477,10-10_scene43,10-10_scene43_id0,2,17936,5,id0,,0,
+478,10-10_scene43,10-10_scene43_id0,3,17940,4,id0,,0,
+479,10-10_scene43,10-10_scene43_id0,3,17955,6,id0,,0,
+481,10-10_scene43,10-10_scene43_id0,5,17959,9,id0,,0,
+483,10-10_scene44,10-10_scene44_id0,3,19539,4,id0,,0,
+486,10-10_scene44,10-10_scene44_id0,3,19582,6,id0,,0,
+482,10-10_scene44,10-10_scene44_id1,2,19494,3,id1,,0,
+488,nodate_scene45,nodate_scene45_id0,1,119,32,id0,,0,low confidence (night / crowded): please spot-check
+498,nodate_scene45,nodate_scene45_id0,2,17,33,id0,drop,0,low confidence (night / crowded): please spot-check
+582,nodate_scene45,nodate_scene45_id0,6,144,39,id0,,0,low confidence (night / crowded): please spot-check
+495,nodate_scene45,nodate_scene45_id1,1,546,14,id1,drop,0,low confidence (night / crowded): please spot-check
+521,nodate_scene45,nodate_scene45_id1,2,578,15,id1,id21,0,low confidence (night / crowded): please spot-check
+564,nodate_scene45,nodate_scene45_id1,4,498,13,id1,drop,0,low confidence (night / crowded): please spot-check
+571,nodate_scene45,nodate_scene45_id1,4,544,3,id1,drop,0,low confidence (night / crowded): please spot-check
+572,nodate_scene45,nodate_scene45_id1,4,556,28,id1,id21,0,low confidence (night / crowded): please spot-check
+578,nodate_scene45,nodate_scene45_id1,5,226,28,id1,id20,0,low confidence (night / crowded): please spot-check
+584,nodate_scene45,nodate_scene45_id1,6,192,35,id1,id20,0,low confidence (night / crowded): please spot-check
+555,nodate_scene45,nodate_scene45_id10,4,349,3,id10,drop,0,low confidence (night / crowded): please spot-check
+561,nodate_scene45,nodate_scene45_id10,4,417,14,id10,drop,0,low confidence (night / crowded): please spot-check
+563,nodate_scene45,nodate_scene45_id10,4,498,3,id10,drop,0,low confidence (night / crowded): please spot-check
+504,nodate_scene45,nodate_scene45_id11,2,304,53,id11,drop,0,low confidence (night / crowded): please spot-check
+506,nodate_scene45,nodate_scene45_id11,2,394,24,id11,id13,0,low confidence (night / crowded): please spot-check
+526,nodate_scene45,nodate_scene45_id11,2,610,44,id11,id21,0,low confidence (night / crowded): please spot-check
+556,nodate_scene45,nodate_scene45_id11,4,355,34,id11,drop,0,low confidence (night / crowded): please spot-check
+559,nodate_scene45,nodate_scene45_id11,4,397,18,id11,id13,0,low confidence (night / crowded): please spot-check
+500,nodate_scene45,nodate_scene45_id12,2,192,81,id12,drop,0,low confidence (night / crowded): please spot-check
+501,nodate_scene45,nodate_scene45_id12,2,286,31,id12,drop,0,low confidence (night / crowded): please spot-check
+507,nodate_scene45,nodate_scene45_id12,2,410,54,id12,id20,0,low confidence (night / crowded): please spot-check
+529,nodate_scene45,nodate_scene45_id13,3,198,10,id13,id13,0,low confidence (night / crowded): please spot-check
+530,nodate_scene45,nodate_scene45_id13,3,222,5,id13,id13,0,low confidence (night / crowded): please spot-check
+531,nodate_scene45,nodate_scene45_id13,3,232,3,id13,id13,0,low confidence (night / crowded): please spot-check
+536,nodate_scene45,nodate_scene45_id13,3,273,5,id13,id13,0,low confidence (night / crowded): please spot-check
+538,nodate_scene45,nodate_scene45_id13,3,295,7,id13,id13,0,low confidence (night / crowded): please spot-check
+539,nodate_scene45,nodate_scene45_id13,3,308,7,id13,id13,0,low confidence (night / crowded): please spot-check
+540,nodate_scene45,nodate_scene45_id13,3,316,6,id13,id13,0,low confidence (night / crowded): please spot-check
+492,nodate_scene45,nodate_scene45_id14,1,230,4,id14,drop,0,low confidence (night / crowded): please spot-check
+515,nodate_scene45,nodate_scene45_id15,2,520,12,id15,,0,low confidence (night / crowded): please spot-check
+517,nodate_scene45,nodate_scene45_id15,2,537,5,id15,,0,low confidence (night / crowded): please spot-check
+519,nodate_scene45,nodate_scene45_id15,2,560,11,id15,,0,low confidence (night / crowded): please spot-check
+523,nodate_scene45,nodate_scene45_id15,2,584,10,id15,,0,low confidence (night / crowded): please spot-check
+516,nodate_scene45,nodate_scene45_id16,2,526,3,id16,,0,low confidence (night / crowded): please spot-check
+525,nodate_scene45,nodate_scene45_id16,2,589,5,id16,,0,low confidence (night / crowded): please spot-check
+568,nodate_scene45,nodate_scene45_id17,4,533,13,id17,drop,0,low confidence (night / crowded): please spot-check
+573,nodate_scene45,nodate_scene45_id18,4,558,21,id18,,0,low confidence (night / crowded): please spot-check
+508,nodate_scene45,nodate_scene45_id19,2,412,6,id19,id13,0,low confidence (night / crowded): please spot-check
+487,nodate_scene45,nodate_scene45_id2,1,115,24,id2,,0,low confidence (night / crowded): please spot-check
+581,nodate_scene45,nodate_scene45_id2,6,136,36,id2,,0,low confidence (night / crowded): please spot-check
+583,nodate_scene45,nodate_scene45_id2,6,181,3,id2,,0,low confidence (night / crowded): please spot-check
+585,nodate_scene45,nodate_scene45_id2,6,194,5,id2,,0,low confidence (night / crowded): please spot-check
+586,nodate_scene45,nodate_scene45_id2,6,205,5,id2,,0,low confidence (night / crowded): please spot-check
+513,nodate_scene45,nodate_scene45_id3,2,452,6,id3,id13,0,low confidence (night / crowded): please spot-check
+537,nodate_scene45,nodate_scene45_id3,3,279,3,id3,drop,0,low confidence (night / crowded): please spot-check
+489,nodate_scene45,nodate_scene45_id4,1,192,10,id4,id23,0,low confidence (night / crowded): please spot-check
+491,nodate_scene45,nodate_scene45_id4,1,222,7,id4,id23,0,low confidence (night / crowded): please spot-check
+493,nodate_scene45,nodate_scene45_id4,1,305,70,id4,id23,0,low confidence (night / crowded): please spot-check
+494,nodate_scene45,nodate_scene45_id4,1,410,86,id4,id23,0,low confidence (night / crowded): please spot-check
+502,nodate_scene45,nodate_scene45_id4,2,304,42,id4,drop,0,low confidence (night / crowded): please spot-check
+524,nodate_scene45,nodate_scene45_id4,2,585,64,id4,drop,0,low confidence (night / crowded): please spot-check
+552,nodate_scene45,nodate_scene45_id4,4,315,22,id4,id13,0,low confidence (night / crowded): please spot-check
+553,nodate_scene45,nodate_scene45_id4,4,337,9,id4,drop,0,low confidence (night / crowded): please spot-check
+554,nodate_scene45,nodate_scene45_id4,4,346,49,id4,id13,0,low confidence (night / crowded): please spot-check
+562,nodate_scene45,nodate_scene45_id4,4,496,17,id4,id23,0,low confidence (night / crowded): please spot-check
+576,nodate_scene45,nodate_scene45_id4,4,571,9,id4,id23,0,low confidence (night / crowded): please spot-check
+490,nodate_scene45,nodate_scene45_id5,1,197,8,id5,drop,0,low confidence (night / crowded): please spot-check
+527,nodate_scene45,nodate_scene45_id5,3,0,50,id5,id22,0,low confidence (night / crowded): please spot-check
+545,nodate_scene45,nodate_scene45_id5,3,494,38,id5,drop,0,low confidence (night / crowded): please spot-check
+547,nodate_scene45,nodate_scene45_id5,3,593,21,id5,id21,0,low confidence (night / crowded): please spot-check
+496,nodate_scene45,nodate_scene45_id6,2,0,40,id6,drop,0,low confidence (night / crowded): please spot-check
+518,nodate_scene45,nodate_scene45_id6,2,543,37,id6,drop,0,low confidence (night / crowded): please spot-check
+549,nodate_scene45,nodate_scene45_id6,4,88,8,id6,id22,0,low confidence (night / crowded): please spot-check
+503,nodate_scene45,nodate_scene45_id7,2,304,11,id7,drop,0,low confidence (night / crowded): please spot-check
+520,nodate_scene45,nodate_scene45_id7,2,575,17,id7,drop,0,low confidence (night / crowded): please spot-check
+535,nodate_scene45,nodate_scene45_id7,3,258,32,id7,drop,0,low confidence (night / crowded): please spot-check
+543,nodate_scene45,nodate_scene45_id7,3,466,79,id7,id20,0,low confidence (night / crowded): please spot-check
+557,nodate_scene45,nodate_scene45_id7,4,383,50,id7,drop,0,low confidence (night / crowded): please spot-check
+565,nodate_scene45,nodate_scene45_id7,4,509,32,id7,drop,0,low confidence (night / crowded): please spot-check
+499,nodate_scene45,nodate_scene45_id8,2,46,29,id8,id22,0,low confidence (night / crowded): please spot-check
+510,nodate_scene45,nodate_scene45_id8,2,433,13,id8,id8,0,low confidence (night / crowded): please spot-check
+548,nodate_scene45,nodate_scene45_id8,4,71,8,id8,id22,0,low confidence (night / crowded): please spot-check
+550,nodate_scene45,nodate_scene45_id8,4,93,25,id8,id8,0,low confidence (night / crowded): please spot-check
+560,nodate_scene45,nodate_scene45_id8,4,402,31,id8,id8,0,low confidence (night / crowded): please spot-check
+541,nodate_scene45,nodate_scene45_id9,3,428,32,id9,,0,low confidence (night / crowded): please spot-check
+579,nodate_scene45,nodate_scene45_id9,5,474,40,id9,,0,low confidence (night / crowded): please spot-check

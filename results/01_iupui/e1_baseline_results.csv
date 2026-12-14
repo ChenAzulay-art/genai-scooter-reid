@@ -1,0 +1,4 @@
+model,Rank-1,Rank-5,mAP,queries
+"E1 ResNet-50 (ImageNet, frozen)",30.2,47.3,16.6,182
+E1 CLIP ViT-B/32 (frozen),41.2,67.0,21.9,182
+E1 DINOv2-S (frozen)*,19.8,46.2,15.6,182
