@@ -162,7 +162,7 @@ Examples: `visuals/E5_success_example.jpg` (correct match across cameras) and `v
 ## 12. Repository structure
 
 ```
-├── slides/                 # proposal and interim presentations (PPTX, PDF)
+├── slides/                 # Proposal.pptx/.pdf (week 5), Interim_Report.pptx/.pdf (week 9)
 ├── code/notebooks/
 │   ├── 01_iupui_test_set_and_baseline.ipynb   # real test set + frozen baselines (E1, CLIP, DINOv2)
 │   ├── 02_gilroy_synthetic_generation.ipynb   # detect, segment, backgrounds, E3/E4, identity check
